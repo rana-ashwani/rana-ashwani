@@ -38,4 +38,4 @@ Projects will be added as they become useful, tested, and properly documented. M
 
 ## Connect
 
-- [LinkedIn](www.linkedin.com/in/ashwanirana09)
+- [LinkedIn](https://www.linkedin.com/in/ashwanirana09)
